@@ -132,9 +132,10 @@ public class RollerAgent : Agent
         continuous[1] = Input.GetAxis("Vertical");
     }
 }
+```
 
 2. Create a "Rollerball.yaml" file (create a Config folder inside your project ) attach the following code 
-
+```
 behaviors:
   RollerBallBehavior:
     trainer_type: ppo
@@ -157,8 +158,14 @@ behaviors:
     max_steps: 500000
     time_horizon: 64
     summary_freq: 10000
+```
 ### Output:
 
+## Before training
+<img width="519" height="320" alt="image" src="https://github.com/user-attachments/assets/c5bffdbc-d88e-4c38-a295-ec79d9b17611" />
+
+## After training
+<img width="421" height="292" alt="image" src="https://github.com/user-attachments/assets/8f008e2f-bc73-43e3-b063-913fab76046d" />
 
 
 
